@@ -1,0 +1,104 @@
+# 世界
+Overworld=§l主世界
+Nether=§l下界
+The End=§l末地
+
+# 生物群系
+Ocean=§l海洋
+Plains=§l平原
+Desert=§l沙漠
+Extreme Hills=§l峭壁
+Forest=§l森林
+Taiga=§l针叶林
+Swampland=§l沼泽
+River=§l河流
+Hell=§l地狱
+Sky=§l天外
+FrozenOcean=§l冻洋
+FrozenRiver=§l冰川
+Ice Plains=§l冰原
+Ice Mountains=§l冰山
+MushroomIsland=§l蘑菇岛
+MushroomIslandShore=§l蘑菇岛岸
+Beach=§l沙滩
+DesertHills=§l沙漠丘陵
+ForestHills=§l森林丘陵
+TaigaHills=§l针叶丘陵
+Extreme Hills Edge=§l峭壁边境
+Jungle=§l雨林
+JungleHills=§l雨林丘陵
+JungleEdge=§l雨林边境
+Deep Ocean=§l深海
+Stone Beach=§l石头滩
+Cold Beach=§l冷沙滩
+Birch Forest=§l桦木林
+Birch Forest Hills=§l桦木林丘陵
+Roofed Forest=§l黑森林
+Cold Taiga=§l冷针叶林
+Cold Taiga Hills=§l冷针叶林丘陵
+Mega Taiga=§l变种针叶林
+Mega Taiga Hills=§l变种针叶林丘陵
+Extreme Hills+=§l变种山丘
+Savanna=§l热带草原
+Savanna Plateau=§l热带高原
+Mesa=§l恶地
+Mesa Plateau F=§l变种恶地高原
+Mesa Plateau=§l恶地高原
+
+# MMM
+
+WorldOcean=§l无垠深海
+WorldPyramid=§l古代陵墓
+WorldUndeadGrave=§l亡灵古墓
+WorldFARAncient=§l远古世界
+WorldMineCave=§l大地矿坑
+WorldOldJungle=§l远古密林
+WorldAncientEmpire=§l远古铥王城
+WorldPeaceAcademy=§l和平学院
+WorldEnderM3=§l末地
+ManaWorldSky=§l天界
+WorldInstanceDungeon=§l地下城
+WorldAncient=§l远古铥遗迹
+
+BiomeWorldAncient=§l蜥蜴人遗址
+BiomeWorldFARAncient=§l古代平原
+BiomeWorldOldJungle=§l远古雨林
+BiomeRoom=§l尘封的密室
+BiomeWorldInstanceDungeon=§l试炼房间
+BiomeManaWorldSky=§l云层之上
+
+# Biome
+Cherry Forest=§l樱花林
+Dead Plain=§l死亡平原
+Lavender Plain=§l薰衣草田
+Sea of Flowers=§l花海
+Dense Forest=§l茂密森林
+Apple Forest=§l苹果森林
+Pine Forest=§l松树林
+Canyon=§l山谷密林
+Rich Forest=§l丰收森林
+Reed Marsh=§l芦苇沼泽
+Barley Plains=§l野麦平原
+Maple Forest=§l枫树林
+Oasis=§l绿洲
+Fertile Forest=§l沃土森林
+Magic Forest=§l魔法森林
+Snowmountain=§l雪山
+Cedar Forest=§l香柏树林
+Volcanic=§l火山
+Badlands=§l荒地
+Bamboo Forest=§l竹林
+Rainbow Forest=§l彩虹森林
+Floodpalin=§l冲积平原
+
+Crimson Forest=§l绯红森林
+Warped Forest=§l诡异森林
+Hell Forest=§l地狱森林
+Meat Plain=§l血肉平原
+Glow Forest=§l荧光森林
+Ash Plain=§l火山灰平原
+Soul Plain=§l灵魂平原
+Glow Plain=§l荧光平原
+
+Ender Forest=§l龙木森林
+BiomeEndBase=§l末地荒地
